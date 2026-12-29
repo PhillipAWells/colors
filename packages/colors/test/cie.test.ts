@@ -4,7 +4,8 @@ import { checkSpaceFile, expectClose } from './support/vectors.js';
 
 describe('CIE and cone response spaces', () => {
 	it('matches the shared vectors in both directions', () => {
-		expect(checkSpaceFile('spaces_cie.json')).toBeGreaterThan(300);
+		// Every vector except the 95 `-table-white` ones, so none is skipped unnoticed.
+		expect(checkSpaceFile('spaces_cie.json')).toBe(351);
 		expect(checkSpaceFile('spaces_lms.json')).toBeGreaterThan(90);
 	});
 

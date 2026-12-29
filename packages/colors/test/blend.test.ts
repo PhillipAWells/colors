@@ -60,4 +60,11 @@ describe('blending', () => {
 		expect(sourceOver({ color: [1, 1, 1], alpha: 0.5 }, { color: [1, 1, 1], alpha: -1 })).toEqual({ color: [0, 0, 0], alpha: 0 });
 		expect(sourceOver(clear, { color: [NaN, 0, 0], alpha: 1 }).color[0]).toBeNaN();
 	});
+
+	it('keeps a negative result alpha', () => {
+		expect(sourceOver({ color: [0, 0, 0], alpha: 0 }, { color: [1, 0.5, 0.25], alpha: -0.5 })).toEqual({
+			color: [1, 0.5, 0.25],
+			alpha: -0.5,
+		});
+	});
 });

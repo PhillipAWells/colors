@@ -25,12 +25,16 @@ material-color-utilities (Apache License, Version 2.0)
 
 What is derived from that work
 
+  - src/tone.ts: the sRGB to XYZ matrix and its inverse, the sRGB transfer and
+    delinearisation functions, the L* helpers and the 8-bit conversions.
+  - src/num.ts: the CIE L* companding function and its inverse, and the interpolation, sign
+    and degree-wrapping helpers.
   - src/viewing.ts: the derivation of the CAM16 viewing-condition constants and the default
     viewing conditions.
   - src/cam16.ts, src/cam16-ucs.ts: the forward and inverse CAM16 and CAM16-UCS
     computations, including their constants and order of operations.
   - src/hct.ts: the HCT solver (Newton iteration on J, polygon-vertex search, critical-plane
-    bisection), its scaled-discount matrices, and the sRGB matrices and L* helpers.
+    bisection) and its scaled-discount matrices.
   - src/palettes/tonal.ts: the tonal palette (hue and chroma across tones), its key-colour
     search and the tone 99 special case; the Material 3 tone stops.
   - src/palettes/core-palette.ts: the core palette derivation (hue and chroma rules,
@@ -45,7 +49,7 @@ What is derived from that work
   - src/palettes/hex.ts: the `#rrggbb` text form; an independent helper that follows the
     format of the reference.
 
-src/index.ts, src/error.ts and src/num.ts are original to this package and are not derived.
+src/index.ts and src/error.ts are original to this package and are not derived.
 
 Changes
 

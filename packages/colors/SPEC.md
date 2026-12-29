@@ -77,7 +77,7 @@ ProPhoto RGB and the ACES spaces are adapted to D65 with Bradford. ProPhoto RGB 
 
 ### Blending and compositing
 
-`blend(backdrop, source, mode)` with the W3C separable modes `multiply`, `screen`, `overlay`, `darken`, `lighten`, `color-dodge`, `color-burn`, `hard-light`, `soft-light`, `difference`, `exclusion`. `composite(backdrop, source, mode)` and `sourceOver(backdrop, source)` take straight-alpha `Alpha` values; a result alpha of zero or less gives transparent black.
+`blend(backdrop, source, mode)` with the W3C separable modes `multiply`, `screen`, `overlay`, `darken`, `lighten`, `color-dodge`, `color-burn`, `hard-light`, `soft-light`, `difference`, `exclusion`. `composite(backdrop, source, mode)` and `sourceOver(backdrop, source)` take straight-alpha `Alpha` values; a result alpha of exactly 0 gives transparent black.
 
 ### Mixing and gradients
 
