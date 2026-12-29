@@ -4,5 +4,8 @@
     "node"
   ],
   "visibility": "public",
-  "unmanaged": []
+  "unmanaged": [],
+  "licenses": {
+    "packages/colors-material": "Apache-2.0"
+  }
 }

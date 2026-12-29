@@ -3,7 +3,6 @@
   "displayName": "Colors Material",
   "description": "CAM16, HCT, tonal palettes and Material 3 colour schemes for TypeScript",
   "version": "3.0.0",
-  "private": true,
   "license": "Apache-2.0",
   "author": "Aaron Wells",
   "homepage": "https://github.com/PhillipAWells/colors/tree/main/packages/colors-material#readme",
