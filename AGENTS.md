@@ -47,7 +47,7 @@ Color conversion and manipulation utilities.
 - Behaviour comes from the specification text: rounding is half away from zero, hue wrapping returns neither `-0` nor `360`, `NaN` handling is explicit.
 - Keep `SPEC.md`, `README.md` and `test/api-surface.test.ts` in step with the exports of each package.
 - This repository is public. Tracked files name no private projects, hosts, local paths or email addresses.
-- `@pawells/colors-material` stays `private` until the manifest check accepts its Apache-2.0 licence.
+- `@pawells/colors-material` is licensed Apache-2.0, declared under `licenses` in `.baseline.json`.
 
 ## Read on demand
 
