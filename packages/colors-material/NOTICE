@@ -1,0 +1,63 @@
+@pawells/colors-material
+Copyright (c) 2026 Aaron Wells
+
+This package is an independent TypeScript implementation derived from the work below. It is
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+material-color-utilities (Apache License, Version 2.0)
+======================================================
+
+  material-color-utilities
+  Copyright 2021-2025 Google LLC
+  https://github.com/material-foundation/material-color-utilities
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+
+What is derived from that work
+
+  - src/tone.ts: the sRGB to XYZ matrix and its inverse, the sRGB transfer and
+    delinearisation functions, the L* helpers and the 8-bit conversions.
+  - src/num.ts: the CIE L* companding function and its inverse, and the interpolation, sign
+    and degree-wrapping helpers.
+  - src/viewing.ts: the derivation of the CAM16 viewing-condition constants and the default
+    viewing conditions.
+  - src/cam16.ts, src/cam16-ucs.ts: the forward and inverse CAM16 and CAM16-UCS
+    computations, including their constants and order of operations.
+  - src/hct.ts: the HCT solver (Newton iteration on J, polygon-vertex search, critical-plane
+    bisection) and its scaled-discount matrices.
+  - src/palettes/tonal.ts: the tonal palette (hue and chroma across tones), its key-colour
+    search and the tone 99 special case; the Material 3 tone stops.
+  - src/palettes/core-palette.ts: the core palette derivation (hue and chroma rules,
+    constants of the standard and content variants, error palette at hue 25 and chroma 84).
+  - src/palettes/scheme.ts: the nine scheme variants, the 59 dynamic colour roles with their
+    contrast curves, tone-delta rules and constants (spec version 2021), and the fixed
+    29-role classic scheme.
+  - src/palettes/temperature.ts: colour temperature over HCT hues (raw and relative
+    temperature, warmest, coldest, complement, analogous colours).
+  - src/palettes/dislike.ts: the disliked-colour predicate and its fix.
+  - src/palettes/harmonize.ts: hue harmonisation, CAM16-UCS blending and hue-only blending.
+  - src/palettes/hex.ts: the `#rrggbb` text form; an independent helper that follows the
+    format of the reference.
+
+src/index.ts and src/error.ts are original to this package and are not derived.
+
+Changes
+
+The following differ from the reference: the critical planes of the solver are computed from
+the sRGB transfer function instead of being tabulated; colours are tuples and continuous
+numbers rather than packed 8-bit integers (8-bit results are produced at the boundaries); the
+conversion of HCT to XYZ is an exact inverse instead of the 8-bit solver; hue wrapping and the
+handling of non-finite input are defined explicitly; no mutable state is shared globally and
+every scheme is computed once into a frozen value; spec version 2025, the watch platform, the
+legacy Android scheme, image quantisation and scoring are not implemented; the API, types and
+error handling are new.
