@@ -10,10 +10,10 @@ ESM only, Node.js 22 or later, no runtime dependencies and no side effects on im
 
 ## Installation
 
-Version 3.0.0 is not released yet. Once released:
+Only dev builds of 3.0.0 are published so far. Without `@dev` you get an empty placeholder.
 
 ```sh
-yarn add @pawells/colors
+yarn add @pawells/colors@dev
 ```
 
 ## Usage

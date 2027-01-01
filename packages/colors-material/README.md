@@ -9,10 +9,10 @@ ESM only, Node.js 22 or later, no side effects on import. It follows Google's ma
 
 ## Installation
 
-The package is not published yet. `@pawells/colors` is a peer dependency:
+Only dev builds of 3.0.0 are published so far. Without `@dev` you get an empty placeholder. `@pawells/colors` is a peer dependency:
 
 ```sh
-yarn add @pawells/colors-material @pawells/colors
+yarn add @pawells/colors-material@dev @pawells/colors@dev
 ```
 
 ## Usage

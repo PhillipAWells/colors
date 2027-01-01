@@ -9,15 +9,15 @@ Color conversion and manipulation utilities.
 
 | Package | Description |
 | --- | --- |
-| [`@pawells/colors`](packages/colors/README.md) | Conversion between colour spaces, difference, contrast, colour vision deficiency, gamut mapping, gradients and CSS Color 4. Version 3.0.0, not released yet. |
-| [`@pawells/colors-material`](packages/colors-material/README.md) | CAM16, HCT, tonal palettes and Material 3 colour schemes. Version 3.0.0, not released yet. |
+| [`@pawells/colors`](packages/colors/README.md) | Conversion between colour spaces, difference, contrast, colour vision deficiency, gamut mapping, gradients and CSS Color 4. Dev builds of 3.0.0 only, so far. |
+| [`@pawells/colors-material`](packages/colors-material/README.md) | CAM16, HCT, tonal palettes and Material 3 colour schemes. Dev builds of 3.0.0 only, so far. |
 
 ## Installation
 
-Once released:
+Install the dev build. Without `@dev` you get an empty placeholder until the first release.
 
 ```sh
-yarn add @pawells/colors
+yarn add @pawells/colors@dev
 ```
 
 To work on the repository:
